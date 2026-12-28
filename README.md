@@ -1,3 +1,5 @@
+[![Python application](https://github.com/nsomnath124/phython-ai-assistant/actions/workflows/python-app.yml/badge.svg)](https://github.com/nsomnath124/phython-ai-assistant/actions/workflows/python-app.yml)
+
 # Somnath's Python AI Assistant
 
 A full-stack, offline-ready Python chatbot built with zero external dependencies. It works in both the **terminal** and a **web browser** using a clean, modern UI.
