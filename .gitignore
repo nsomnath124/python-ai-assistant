@@ -1,0 +1,7 @@
+somnath/
+__pycache__/
+*.pyc
+memory.json
+chat_history.txt
+chat_export.txt
+.DS_Store
