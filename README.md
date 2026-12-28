@@ -1,4 +1,4 @@
-[![Python application](https://github.com/nsomnath124/phython-ai-assistant/actions/workflows/python-app.yml/badge.svg)](https://github.com/nsomnath124/phython-ai-assistant/actions/workflows/python-app.yml)
+[![Python application](https://github.com/nsomnath124/python-ai-assistant/actions/workflows/python-app.yml/badge.svg)](https://github.com/nsomnath124/python-ai-assistant/actions/workflows/python-app.yml)
 
 # Somnath's Python AI Assistant
 
